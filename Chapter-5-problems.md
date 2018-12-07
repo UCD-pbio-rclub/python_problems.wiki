@@ -11,4 +11,4 @@ Enter your problems below.  Remember to use markdown formatting.
 
 ## Rie
 
-### Q3. Import Brapa_cpm.csv dataset that we used last week. Extract wyo_leaf_FPsc_04_141,wyo_leaf_FPsc_04_170, wyo_leaf_FPsc_04_174 samples, assuming those samples are biological replicates. Make a new data frame (I call it dataA)  with these 3 samples. Get averages for each gene. Append average to dataA. 
+### Q3. Import Brapa_cpm.csv dataset that we used last week. Extract wyo_leaf_FPsc_04_141,wyo_leaf_FPsc_04_170, wyo_leaf_FPsc_04_174 samples, assuming those samples are biological replicates. Make a new data frame (I call it dataA)  with these 3 samples. Get averages for each gene. Append the averages to dataA. 
