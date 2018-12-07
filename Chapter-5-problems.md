@@ -3,7 +3,10 @@ Enter your problems below.  Remember to use markdown formatting.
 ## Julin
 
 ### Q1
-...
+1. Import the "Tomato.csv" data set from this repository
+2. Make a new data frame that retains the "trt", "hyp", and "species" columns.
+3. Now subset the new data frame do that it only has the S. chilense data.
+4. Calculate the mean of the hyp column separately for the "H" and "L" treatments.
 
 ## Min-Yao
 
