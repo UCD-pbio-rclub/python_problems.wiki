@@ -1,9 +1,10 @@
 ## Julin
 
 ## Rie
-###Import "Brapa_cpm.csv" file.
-###(1) Find variance for each gene.
-###(2) Sort the genes by variance. Find the most variable gene in the file.
+### Import "Brapa_cpm.csv" file.
+### (1) Find variance for each gene.
+### (2) Sort the genes by variance. Find the most variable gene in the file.
+
 
 ## Min-Yao
 ### Import the data that we used last week as a DataFrame.
