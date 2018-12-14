@@ -17,6 +17,9 @@
 continue with https://github.com/cuttlefishh/python-for-data-analysis/blob/master/assignments/assignment6.md A & B
 
 D1) convert temp to dataframe, use apply function to convert temperature_deg_c to temperature_deg_f and store the data in a new dataframe called temp1
+
 D2) use list comprehension to achive the above task
+
 E1) sort the rows in df by sequence_split_libraries values from high to low and store the results as temp3
+
 E2) sort the columns in df by column names from A to Z and store the results as temp4.
