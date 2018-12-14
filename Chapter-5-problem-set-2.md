@@ -23,3 +23,13 @@ D2) use list comprehension to achive the above task
 E1) sort the rows in df by sequence_split_libraries values from high to low and store the results as temp3
 
 E2) sort the columns in df by column names from A to Z and store the results as temp4.
+
+## John
+Using ```import pandas_datareader.data as web``` 
+1. create a series using your favorite stock company
+
+2. Find the worse trading day for the company
+
+3. Find the best trading day for the company
+
+4. Find the average trading price
