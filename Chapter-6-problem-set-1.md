@@ -7,3 +7,8 @@ https://www.wrh.noaa.gov/mesowest/getobext.php?wfo=sto&sid=KEDU&num=72&raw=0
 https://www.shastaavalanche.org/weather/weather-stations/skibowl-stats
 
 https://mesowest.utah.edu/cgi-bin/droman/meso_base_dyn.cgi?stn=MSSKI&unit=0&timetype=LOCAL
+
+## Min-Yao
+
+1. Please try to Web Scraping from USDA Food Database. Check the first 5 rows to see the format is correct or not.
+https://ndb.nal.usda.gov/ndb/search/list
