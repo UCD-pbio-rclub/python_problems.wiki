@@ -11,5 +11,5 @@ https://mesowest.utah.edu/cgi-bin/droman/meso_base_dyn.cgi?stn=MSSKI&unit=0&time
 ## Min-Yao
 
 1. Please try to Web Scraping from USDA Food Database. Check the first 5 rows to see the format is correct or not.
-2. Please computing the number of food data from each Food Group or Manufacturer.
+2. Please compute the number of food data from each Food Group or Manufacturer.
 https://ndb.nal.usda.gov/ndb/search/list
