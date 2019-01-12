@@ -69,3 +69,12 @@ sfArt[sfArt.artist == freqArtist][["created_at","title"]]
 
 ---
 source: https://www.kaggle.com/san-francisco/sf-sf-civic-art-collection#sf-civic-art-collection.csv
+
+## Junqi Lu
+1. Scrape UC Davis DC Menu page: https://housing.ucdavis.edu/dining/menus/dining-commons/tercero/ and construct a dictionary to store each meal's dishes.
+
+2. For each dish, scrape the first 5 image URL from the google image searching page of that dish's name. 
+
+3. Use those URLs to construct a simple HTML file. 
+
+4. Email that HTML from python to yourself. 
