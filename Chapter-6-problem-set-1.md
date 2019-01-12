@@ -77,4 +77,4 @@ source: https://www.kaggle.com/san-francisco/sf-sf-civic-art-collection#sf-civic
 
 3. Use those URLs to construct a simple HTML file. 
 
-4. Email that HTML from python to yourself. 
+4. Email that HTML from Python to yourself. 
