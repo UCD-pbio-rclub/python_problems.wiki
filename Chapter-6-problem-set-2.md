@@ -122,3 +122,33 @@ print (lyrics)
 </p>
 </details>
 
+## Julin
+
+There is a [RESTful API to query NWS weather forecasts.](https://www.weather.gov/documentation/services-web-api)
+
+I am going to make your life somewhat easier by providing you with a URL that you can use:
+`https://api.weather.gov/points/38.5449%2C-121.7405/forecast` will get you the forecast for Davis.
+
+In python get the data returned by that url and parse it to give you a data frame with the name of the day, temperature, wind speed and direction, and the detailed forecast.
+
+<details><summary>Answer</summary>
+<p>
+
+```python
+import requests
+
+import pandas as pd
+
+url = "https://api.weather.gov/points/38.5449%2C-121.7405/forecast"
+
+resp = requests.get(url)
+
+data = resp.json()
+
+weather = pd.DataFrame(data['properties']['periods'], columns=['name', 'temperature', 'windSpeed', 'windDirection', 'detailedForecast'])
+```
+</p>
+</details>
+
+
+
