@@ -185,10 +185,10 @@ I used the stat from Golden State Warriors (https://www.nba.com/warriors/stats).
 1. Get the players' stat. (This site contains two tables, so pick up one of the tables to work with). 
 
 <details><summary>Answer</summary>
+<p>
 ```python
 data = pd.read_html('https://www.nba.com/warriors/stats', header=0)
 table1 = data[0]
-
 # I tried to use requests.get(), but got an error message. 
 ```
 </p>
@@ -197,6 +197,8 @@ table1 = data[0]
 2. Convert the extracted data to binary format. 
 
 <details><summary>Answer</summary>
+<p>
+
 ```python
 dat2 = dat1.to_pickle('dat2_pickle')
 pd.read_pickle('dat2_pickle') #just for confirmation 
