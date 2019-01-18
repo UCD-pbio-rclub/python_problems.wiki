@@ -152,7 +152,7 @@ weather = pd.DataFrame(data['properties']['periods'], columns=['name', 'temperat
 
 ## Min-Yao
 
-We are going to look at a calendar of all ProAm ballroom dance events in 2019 and future. 
+We are going to look at a calendar of all ProAm ballroom dance events in 2019 and future. http://www.wdcdance.com/index.php/competitive-dance/calendar-all-events
 1. use `requests.get(url)` and `pd.read_html` to get all event data from the website. What is the difference?
 
 
