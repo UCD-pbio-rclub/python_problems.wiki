@@ -186,6 +186,7 @@ I used the stat from Golden State Warriors (https://www.nba.com/warriors/stats).
 
 <details><summary>Answer</summary>
 <p>
+
 ```python
 data = pd.read_html('https://www.nba.com/warriors/stats', header=0)
 table1 = data[0]
