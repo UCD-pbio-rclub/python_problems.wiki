@@ -207,3 +207,34 @@ pd.read_pickle('dat2_pickle') #just for confirmation
 </p>
 </details>
 
+## Junqi 
+From the 1st 250 inputs of the UC Davis page on thegradcafe (https://www.thegradcafe.com/survey/index.php?q=uc+davis&t=a&o=&pp=250)
+
+1. Get the DataFrame 
+
+<details><summary>Answer</summary>
+<p>
+
+```python
+frame = pd.read_html('https://www.thegradcafe.com/survey/index.php?q=uc+davis&t=a&o=&pp=250', header=0)[0]
+print(type(frame))
+```
+</p>
+</details>
+
+2. Find out the most frequent program that people reported in this page.
+
+<details><summary>Answer</summary>
+<p>
+
+```python
+program = frame['Program (Season)'].value_counts().head(1)
+print(program) 
+```
+</p>
+</details>
+
+3. Try the whole process on all the inputs in the database. 
+
+
+
