@@ -263,6 +263,6 @@ searchreturn = data['results']
 for all in searchreturn:
     if 'egg' not in all['ingredients']:
         print(all['title'] + " : " + all['href'])
-
+```
 </p>
 </details>
