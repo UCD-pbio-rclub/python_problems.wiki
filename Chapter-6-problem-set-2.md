@@ -177,3 +177,32 @@ len(tables)
 </details>
 
 2. You may notice that this generates 93 tables. How to put all of them in one table?
+
+## Kae
+
+I want to bake a cake for my friend's birthday. I found [this](http://www.recipepuppy.com/api/) API with lots of recipes. I'd like to find one that is a **cake** with **nutella** in it. However, my friend is allergic to eggs, so I can't use any recipes with eggs in them.
+
+Please find some recipes (and their links) that will not make my friend sick!
+
+
+<details><summary>Answer</summary>
+<p>
+
+```python
+
+url = "http://www.recipepuppy.com/api/"
+
+parameters = {"i": "nutella", "q" : "cake"}
+
+resp = requests.get(url, params=parameters)
+
+data = resp.json()
+
+searchreturn = data['results']
+
+for all in searchreturn:
+    if 'egg' not in all['ingredients']:
+        print(all['title'] + " : " + all['href'])
+```
+</p>
+</details>
