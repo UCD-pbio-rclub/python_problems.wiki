@@ -234,7 +234,7 @@ print(program)
 </p>
 </details>
 
-3. Try the whole process on all the inputs in the database. 
+3. Try the whole process on all the inputs in the database. (Hint: return all the DataFrame into a list and then use pd.concat(dataframe_list)) 
 
 
 
