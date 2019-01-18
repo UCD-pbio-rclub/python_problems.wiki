@@ -16,6 +16,7 @@ resp
 </p>
 </details>
 
+
 2. Process the JSON of the response and create a pandas data frame with columns for each player's name, position, team, and season points
 
 <details><summary>Answer</summary>
@@ -39,3 +40,85 @@ data3[data3['position']=='QB'].sort_values(by=['seasonPts'], ascending=False).he
 ```
 </p>
 </details>
+
+## Joel R.
+
+This is an API that might be cool to to use also in the next chapter when we use regular expressions. It can search for lyrics, using the artist/band and song 
+
+The url is 
+<a href="https://api.lyrics.ovh/v1/"> https://api.lyrics.ovh/v1/ </a>
+
+First, we define the parameters of the search (band AND song)
+
+```python
+artist = "queen" #try to use full names
+song = "bohemian rhapsody" #with spaces
+# This is how the url would look:
+url = 'https://api.lyrics.ovh/v1/' #an API that searches lyrics
+url= url + artist.lower() + "/" + song.lower()
+```
+
+1. How would you interact with the API in python to get the lyrics?
+
+<details><summary>Answer</summary>
+<p>
+
+```python
+import requests
+request = requests.get(url)
+request #response should be 200
+response = request.json()
+
+```
+</p>
+</details>
+
+2. What is returned?
+
+<details><summary>Answer</summary>
+<p>
+
+```python
+print (response)
+```
+</p>
+</details>
+
+<br>
+3. what type of object is returned by the request?
+
+<details><summary>Answer</summary>
+<p>
+
+```python
+type(resp)
+```
+</p>
+
+
+<details><summary>3.b</summary>
+
+Could you <em>directly<em> update the key to contain the name of the song  instead of the text "lyrics"?
+<p>
+```python
+Not really, keys are immutable
+```
+</p>
+</details>
+
+
+</details>
+</details>
+
+4. How can you unpack the lyrics into a string object?
+
+<details><summary>Answer</summary>
+<p>
+
+```python
+lyrics = list(response.values())[0]
+print (lyrics)
+```
+</p>
+</details>
+
