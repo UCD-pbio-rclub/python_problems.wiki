@@ -16,7 +16,7 @@ resp
 </p>
 </details>
 
-2. Process the JSON of the response and create a pandas data frame with columns for each players name, position, team, and season points
+2. Process the JSON of the response and create a pandas data frame with columns for each player's name, position, team, and season points
 
 <details><summary>Answer</summary>
 <p>
