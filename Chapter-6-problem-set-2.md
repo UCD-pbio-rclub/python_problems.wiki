@@ -178,6 +178,7 @@ len(tables)
 
 2. You may notice that this generates 93 tables. How to put all of them in one table?
 
+
 ## Rie
 
 I used the stat from Golden State Warriors (https://www.nba.com/warriors/stats).
@@ -236,5 +237,32 @@ print(program)
 
 3. Try the whole process on all the inputs in the database. (Hint: return all the DataFrame into a list and then use pd.concat(dataframe_list). Be careful this method will fuse the DataFrames with their headers. Think how to solve this.) 
 
+## Kae
+
+I want to bake a cake for my friend's birthday. 
+I found [this](http://www.recipepuppy.com/api/) API with lots of recipes, and I want to find a recipe for a **cake** with **nutella** in it. However, my friend is allergic to eggs, so I can't use any recipes that include eggs.
+
+Please find recipes (and their URLs) of cakes that won't make my friend sick!
+
+<details><summary>Answer</summary>
+<p>
+
+```python
 
 
+url = "http://www.recipepuppy.com/api/"
+
+parameters = {"i": "nutella", "q" : "cake"}
+
+resp = requests.get(url, params=parameters)
+
+data = resp.json()
+
+searchreturn = data['results']
+
+for all in searchreturn:
+    if 'egg' not in all['ingredients']:
+        print(all['title'] + " : " + all['href'])
+
+</p>
+</details>
