@@ -153,7 +153,7 @@ weather = pd.DataFrame(data['properties']['periods'], columns=['name', 'temperat
 ## Min-Yao
 
 We are going to look at a calendar of all ProAm ballroom dance events in 2019 and future. 
-1. use requests.get(url) to get all event data from the website.
+1. use `requests.get(url)` and `pd.read_html` to get all event data from the website. What is the difference?
 
 
 <details><summary>Answer</summary>
@@ -171,7 +171,9 @@ data = resp.json()
 tables = pd.read_html('http://www.wdcdance.com/index.php/competitive-dance/calendar-all-events')
 len(tables)
 
-# read_html works.
+# read_html works. 
 ```
 </p>
 </details>
+
+2. You may notice that this generates 93 tables. How to put all of them in one table?
