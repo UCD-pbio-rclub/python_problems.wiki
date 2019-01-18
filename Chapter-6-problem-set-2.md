@@ -153,7 +153,7 @@ weather = pd.DataFrame(data['properties']['periods'], columns=['name', 'temperat
 ## Min-Yao
 
 We are going to look at a calendar of all ProAm ballroom dance events in 2019 and future. 
-
+1. use requests.get(url) to get all event data from the website.
 
 
 <details><summary>Answer</summary>
