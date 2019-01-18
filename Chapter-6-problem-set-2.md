@@ -150,5 +150,28 @@ weather = pd.DataFrame(data['properties']['periods'], columns=['name', 'temperat
 </p>
 </details>
 
+## Min-Yao
+
+We are going to look at a calendar of all ProAm ballroom dance events in 2019 and future. 
 
 
+
+<details><summary>Answer</summary>
+<p>
+
+```python
+import requests
+url = 'http://www.wdcdance.com/index.php/competitive-dance/calendar-all-events'
+resp = requests.get(url)
+resp
+data = resp.json()
+
+# I am not sure how to get URL of a website for JSON. Could anyone help me with this?
+
+tables = pd.read_html('http://www.wdcdance.com/index.php/competitive-dance/calendar-all-events')
+len(tables)
+
+# read_html works.
+```
+</p>
+</details>
