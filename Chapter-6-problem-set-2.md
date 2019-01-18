@@ -178,31 +178,29 @@ len(tables)
 
 2. You may notice that this generates 93 tables. How to put all of them in one table?
 
-## Kae
+## Rie
 
-I want to bake a cake for my friend's birthday. I found [this](http://www.recipepuppy.com/api/) API with lots of recipes. I'd like to find one that is a **cake** with **nutella** in it. However, my friend is allergic to eggs, so I can't use any recipes with eggs in them.
+I used the stat from Golden State Warriors (https://www.nba.com/warriors/stats).
 
-Please find some recipes (and their links) that will not make my friend sick!
-
+1. Get the players' stat. (This site contains two tables, so pick up one of the tables to work with). 
 
 <details><summary>Answer</summary>
-<p>
-
 ```python
+data = pd.read_html('https://www.nba.com/warriors/stats', header=0)
+table1 = data[0]
 
-url = "http://www.recipepuppy.com/api/"
-
-parameters = {"i": "nutella", "q" : "cake"}
-
-resp = requests.get(url, params=parameters)
-
-data = resp.json()
-
-searchreturn = data['results']
-
-for all in searchreturn:
-    if 'egg' not in all['ingredients']:
-        print(all['title'] + " : " + all['href'])
+# I tried to use requests.get(), but got an error message. 
 ```
 </p>
 </details>
+
+2. Convert the extracted data to binary format. 
+
+<details><summary>Answer</summary>
+```python
+dat2 = dat1.to_pickle('dat2_pickle')
+pd.read_pickle('dat2_pickle') #just for confirmation 
+```
+</p>
+</details>
+
