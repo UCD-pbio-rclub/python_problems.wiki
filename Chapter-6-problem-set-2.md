@@ -152,31 +152,52 @@ weather = pd.DataFrame(data['properties']['periods'], columns=['name', 'temperat
 
 ## Min-Yao
 
-We are going to look at a calendar of all ProAm ballroom dance events in 2019 and future. http://www.wdcdance.com/index.php/competitive-dance/calendar-all-events
-1. use `requests.get(url)` and `pd.read_html` to get all event data from the website. What is the difference?
+This question is related to 6.2 Binary Data Formats: Reading Microsoft Excel Files.
+We are going to look at the List of Athletes on world dancesport federation. Here is the link: https://www.worlddancesport.org/Athlete/List#divisionFilter=General&divisionFilter=Professional&genderFilter=Male&genderFilter=Female&statusFilter=Active&countryFilter=-1&ageGroupFilter=180&ageGroupFilter=179&ageGroupFilter=177&ageGroupFilter=178&ageGroupFilter=175&ageGroupFilter=176&ageGroupFilter=197&ageGroupFilter=198&ageGroupFilter=199&ageGroupFilter=200&ageGroupFilter=201&ageGroupFilter=202&ageGroupFilter=203&ageGroupFilter=204&profileFilter=false&formAction=&Column=AgeGroup&Direction=Ascending&page=1&pageSize=25
 
+### 1. Please download all data from the website and make a dataFrame.
 
 <details><summary>Answer</summary>
 <p>
 
 ```python
-import requests
-url = 'http://www.wdcdance.com/index.php/competitive-dance/calendar-all-events'
-resp = requests.get(url)
-resp
-data = resp.json()
+# Download the excel file from website.
 
-# I am not sure how to get URL of a website for JSON. Could anyone help me with this?
+xlsx = pd.ExcelFile('HW6/WDSF Athletes on 2019-01-20.xlsx')
+Athletes = pd.read_excel(xlsx, 'Couples')
+Athletes.head()
 
-tables = pd.read_html('http://www.wdcdance.com/index.php/competitive-dance/calendar-all-events')
-len(tables)
-
-# read_html works. 
 ```
 </p>
 </details>
 
-2. You may notice that this generates 93 tables. How to put all of them in one table?
+### 2. Please calculate the number of athletes from each country. What are the top 3 country have the highest number of athletes in dancesport?
+
+<details><summary>Answer</summary>
+<p>
+
+```python
+Athletes_Representing = Athletes['Representing']
+Athletes_Representing.value_counts()
+```
+</p>
+</details>
+
+### 3. Let's focus on the top1 country that you find from question 2. Please calculate the number of athletes from each age group in this country.
+
+<details><summary>Answer</summary>
+<p>
+
+```python
+Top1Athletes = Athletes.Representing.value_counts().head(1).index[0]
+Top1Athletes
+RussiaAthletes = Athletes[Athletes.Representing == Top1Athletes]
+RussiaAthletes
+RAthletes_Age = RussiaAthletes['Age group']
+RAthletes_Age.value_counts()
+```
+</p>
+</details>
 
 
 ## Rie
