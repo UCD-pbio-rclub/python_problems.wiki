@@ -153,7 +153,7 @@ weather = pd.DataFrame(data['properties']['periods'], columns=['name', 'temperat
 ## Min-Yao
 
 #### This question is related to 6.2 Binary Data Formats: Reading Microsoft Excel Files.
-#### We are going to look at the List of Athletes on world dancesport federation. 
+#### We are going to look at the list of ballroom dance athletes on World Dancesport Federation. 
 Here is the link: https://www.worlddancesport.org/Athlete/List#divisionFilter=General&divisionFilter=Professional&genderFilter=Male&genderFilter=Female&statusFilter=Active&countryFilter=-1&ageGroupFilter=180&ageGroupFilter=179&ageGroupFilter=177&ageGroupFilter=178&ageGroupFilter=175&ageGroupFilter=176&ageGroupFilter=197&ageGroupFilter=198&ageGroupFilter=199&ageGroupFilter=200&ageGroupFilter=201&ageGroupFilter=202&ageGroupFilter=203&ageGroupFilter=204&profileFilter=false&formAction=&Column=AgeGroup&Direction=Ascending&page=1&pageSize=25
 
 ### 1. Please download all data from the website and make a dataFrame.
@@ -162,7 +162,7 @@ Here is the link: https://www.worlddancesport.org/Athlete/List#divisionFilter=Ge
 <p>
 
 ```python
-# Download the excel file from website.
+# Download the excel file from the website.
 
 xlsx = pd.ExcelFile('HW6/WDSF Athletes on 2019-01-20.xlsx')
 Athletes = pd.read_excel(xlsx, 'Couples')
@@ -184,7 +184,7 @@ Athletes_Representing.value_counts()
 </p>
 </details>
 
-### 3. Let's focus on the top1 country that you find from question 2. Make a new excel file with only the athletes from thiscountry and please calculate the number of athletes from each age group in this country.
+### 3. Let's focus on the top1 country that you find from question 2. Make a new excel file with only the athletes from this country and please calculate the number of athletes from each age group in this country.
 
 <details><summary>Answer</summary>
 <p>
