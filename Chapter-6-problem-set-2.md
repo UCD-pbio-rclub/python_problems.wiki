@@ -184,7 +184,7 @@ Athletes_Representing.value_counts()
 </p>
 </details>
 
-### 3. Let's focus on the top1 country that you find from question 2. Please calculate the number of athletes from each age group in this country.
+### 3. Let's focus on the top1 country that you find from question 2. Make a new excel file with only the athletes from thiscountry and please calculate the number of athletes from each age group in this country.
 
 <details><summary>Answer</summary>
 <p>
@@ -194,6 +194,7 @@ Top1Athletes = Athletes.Representing.value_counts().head(1).index[0]
 Top1Athletes
 RussiaAthletes = Athletes[Athletes.Representing == Top1Athletes]
 RussiaAthletes
+RussiaAthletes.to_excel('HW6/RussiaAthletes.xlsx')
 RAthletes_Age = RussiaAthletes['Age group']
 RAthletes_Age.value_counts()
 ```
