@@ -172,7 +172,7 @@ Athletes.head()
 </p>
 </details>
 
-### 2. Please calculate the number of athletes from each country. What are the top 3 country have the highest number of athletes in dancesport?
+### 2. Please calculate the number of athletes from each country. Which countries are the top 3 countries have the highest number of athletes in dancesport?
 
 <details><summary>Answer</summary>
 <p>
