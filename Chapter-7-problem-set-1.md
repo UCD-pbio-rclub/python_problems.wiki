@@ -35,3 +35,26 @@ replaced_RNASeq
 reduced_RNASeq = replaced_RNASeq.dropna(how='all')
 reduced_RNASeq
 ```
+
+## Julin
+
+In Chapter 7.1 we learned how to replace a missing value in a Series with the mean value of that series.  Now we work with data frames.  Create a data frame like so:
+
+```python
+import pandas as pd
+import numpy as np
+from numpy import nan as NA
+
+data = pd.DataFrame(np.random.randn(5,5))
+
+data.iloc[3] = NA
+
+data.iloc[2:, 3] = NA
+
+data
+```
+
+1. For each column of the data frame that has missing data, replace that data with the mean values of the data in that column.
+
+2. Do the same thing, but only if there are less than 3 missing values in the column; otherwise leave the NAs there.
+
