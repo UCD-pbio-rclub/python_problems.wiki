@@ -114,3 +114,55 @@ data.fillna(colmeans)
 3. Compute miRNA ratio relative to the total. Append the ratio information in a new column. 
 
 I will upload the answers soon...
+
+---
+
+## Joel
+
+Create a DataFrame with random numbers
+
+```python
+import pandas as pd
+import numpy as np
+
+data = pd.DataFrame(np.random.randn(20),columns=["S1"])
+```
+
+1. Bin data into quartiles (for bonus, label them according to their bin)
+
+<details><summary>Answer</summary>
+<p>
+
+```python
+## qcut to cut into quantiles, 
+# 4 to bin into 4 equal parts
+# labels to assign labels to each element
+quarts = pd.qcut(data["S1"],4,labels = ["25","50","75","100"])
+```
+</p>
+</details>
+
+2. Assign the corresponding bin label to the index of the data
+
+<details><summary>Answer</summary>
+<p>
+
+```python
+data.index=quarts # Assigns the labels
+data.sort_values(by="S1",ascending=True) #Makes sure they're in order
+```
+</p>
+</details>
+
+
+3. Get the values for the first quartile in ascending order
+
+<details><summary>Answer</summary>
+<p>
+
+```python
+data.loc["25"].sort_values(by="S1",ascending=True)
+```
+</p>
+</details>
+
