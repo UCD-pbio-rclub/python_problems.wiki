@@ -56,5 +56,30 @@ data
 
 1. For each column of the data frame that has missing data, replace that data with the mean values of the data in that column.
 
+<details><summary>Answer</summary>
+<p>
+
+```python
+# it turns out the same method works, column-wise, on DataFrames
+data.fillna(data.mean())
+```
+</p>
+
 2. Do the same thing, but only if there are less than 3 missing values in the column; otherwise leave the NAs there.
+
+<details><summary>Answer</summary>
+<p>
+
+```python
+# first find out which columns have less than 3 NAs
+datafill = len(data) - data.count() < 3  # the lhs gives number of NAs per column
+
+# next compute column means and replace with NA where appropriate
+colmeans = data.mean()
+colmeans[[not i for i in datafill]] = NA 
+
+# now use these as the replacement 
+data.fillna(colmeans)
+```
+</p>
 
