@@ -15,3 +15,23 @@ df
 3. Remove all columns where at least half the rows have missing data
 4. Combine problems 2 and 3. Does the order matter?
 5. Remove all rows which have NA in either column 'b' or 'f'
+
+## Min-Yao
+1. Import my RNA-Seq CPM data from 'Expression Browser_CPM_practice.xlsx' file. Please made the Itag number become the row index. How many genes in this data set?
+```python
+xlsx = pd.ExcelFile('HW7/Expression Browser_CPM_practice.xlsx')
+RNASeq = pd.read_excel(xlsx, 'Expression Browser_CPM')
+RNASeq
+RNASeq = RNASeq.set_index('Name')
+RNASeq
+```
+2. Please replace all 0 with NA. 
+```python
+replaced_RNASeq = RNASeq.replace(0, NA)
+replaced_RNASeq
+```
+3. We want to remove the genes that have no expression in all samples. How many genes left after we remove these genes.
+```python
+reduced_RNASeq = replaced_RNASeq.dropna(how='all')
+reduced_RNASeq
+```
