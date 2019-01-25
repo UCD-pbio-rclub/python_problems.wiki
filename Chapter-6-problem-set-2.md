@@ -263,7 +263,7 @@ print(program)
 ## Kae
 
 I want to bake a cake for my friend's birthday. 
-I found [this](http://www.recipepuppy.com/api/) API with lots of recipes, and I want to find a recipe for a **cake** with **nutella** in it. However, my friend is allergic to eggs, so I can't use any recipes that include eggs.
+I found [this](http://www.recipepuppy.com/about/api/) API with lots of recipes, and I want to find a recipe for a **cake** with **nutella** in it. However, my friend is allergic to eggs, so I can't use any recipes that include eggs.
 
 Please find recipes (and their URLs) of cakes that won't make my friend sick!
 
