@@ -31,6 +31,7 @@ RNASeq
 </p>
 </details>
 
+
 2. Please replace all 0 with NA. 
 
 <details><summary>Answer</summary>
@@ -42,6 +43,7 @@ replaced_RNASeq
 </p>
 </details>
 
+
 3. We want to remove the genes that have no expression in all samples. How many genes left after we remove these genes.
 
 <details><summary>Answer</summary>
@@ -52,6 +54,7 @@ reduced_RNASeq
 ```
 </p>
 </details>
+
 
 ## Julin
 
@@ -81,6 +84,7 @@ data.fillna(data.mean())
 ```
 </p>
 </details>
+
 
 2. Do the same thing, but only if there are less than 3 missing values in the column; otherwise leave the NAs there.
 
