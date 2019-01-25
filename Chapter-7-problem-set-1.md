@@ -105,3 +105,12 @@ data.fillna(colmeans)
 </p>
 </details>
 
+
+## Rie
+1. Read CSV file named "soybean_miR.phythonClub.012519.csv" in my directory(https://github.com/UCD-pbio-rclub/python-data-analysis_RieU/blob/master/soybean_miR.phythonClub.012519.csv). "num" means the number of miRNA in the category that I am interested. I want to see the ratio of each miRNA relative to the total. 
+
+2. Eliminated the rows containing 0 because I am not interested in those miRNAs!
+
+3. Compute miRNA ratio relative to the total. Append the ratio information in a new column. 
+
+I will upload the answers soon...
