@@ -165,4 +165,3 @@ data.loc["25"].sort_values(by="S1",ascending=True)
 ```
 </p>
 </details>
-
