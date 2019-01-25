@@ -18,6 +18,8 @@ df
 
 ## Min-Yao
 1. Import my RNA-Seq CPM data from 'Expression Browser_CPM_practice.xlsx' file. Please made the Itag number become the row index. How many genes in this data set?
+<details><summary>Answer</summary>
+<p>
 ```python
 xlsx = pd.ExcelFile('HW7/Expression Browser_CPM_practice.xlsx')
 RNASeq = pd.read_excel(xlsx, 'Expression Browser_CPM')
@@ -25,16 +27,26 @@ RNASeq
 RNASeq = RNASeq.set_index('Name')
 RNASeq
 ```
+<\p>
+
 2. Please replace all 0 with NA. 
+
+<details><summary>Answer</summary>
+<p>
 ```python
 replaced_RNASeq = RNASeq.replace(0, NA)
 replaced_RNASeq
 ```
+<\p>
+
 3. We want to remove the genes that have no expression in all samples. How many genes left after we remove these genes.
+<details><summary>Answer</summary>
+<p>
 ```python
 reduced_RNASeq = replaced_RNASeq.dropna(how='all')
 reduced_RNASeq
 ```
+<\p>
 
 ## Julin
 
@@ -58,12 +70,11 @@ data
 
 <details><summary>Answer</summary>
 <p>
-
 ```python
 # it turns out the same method works, column-wise, on DataFrames
 data.fillna(data.mean())
 ```
-</p>
+<\p>
 
 2. Do the same thing, but only if there are less than 3 missing values in the column; otherwise leave the NAs there.
 
@@ -81,5 +92,5 @@ colmeans[[not i for i in datafill]] = NA
 # now use these as the replacement 
 data.fillna(colmeans)
 ```
-</p>
+<\p>
 
