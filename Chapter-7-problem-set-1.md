@@ -5,6 +5,7 @@ Practice with missing data
 ```python
 import pandas as pd
 import numpy as np
+from numpy import NAN as NA
 df = pd.DataFrame(np.random.randn(10, 10), columns= ['a','b','c','d','e','f','g','h','i','j'])
 df.iloc[:7, 1:3] = NA
 df.iloc[4:8, 5:8] = NA
