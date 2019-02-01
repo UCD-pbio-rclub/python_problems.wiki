@@ -40,7 +40,7 @@ print(RNA)
 </p>
 </details>  
 
-2. I work for telemarketing company and I've been given a list of phone numbers to call today. Luckily for me, I only need to call properly formatted numbers with area codes of either 603 or 503. What regular expression can I use to pull these numbers from my list?
+2. I work for telemarketing company and I've been given a list of phone numbers the branch needs to call today. Luckily for me, I'm only responsible for calling properly formatted (XXX)XXX-XXXX numbers with area codes of either 603 or 503. What regular expression can I use to pull these numbers from my list?
 Try [this](https://pythex.org) if you're having trouble.
 
 <details><summary>Answer</summary>
