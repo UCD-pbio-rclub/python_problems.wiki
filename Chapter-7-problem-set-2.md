@@ -15,4 +15,20 @@ Find me Beer using this https://api.openbrewerydb.org/breweries?
 
 2. Some columns have number in percentage inside of the parentheses. Remove those parentheses, then place the values inside of parentheses to the separate columns.
 
+## Kae
 
+Let's do some regex practice!
+
+1. a. Create a random DNA sequence of length 30.
+1. b. Using regex, please convert the DNA sequence to RNA. 
+
+2. I work for telemarketing company and I've been given a list of phone numbers to call today. Luckily for me, I only need to call properly formatted numbers with area codes of either 603 or 503. What regular expression can I use to pull these numbers from my list?
+
+<details><summary>Answer</summary>
+<p>
+
+```python
+^\((?:603|503)\)[0-9]{3}-[0-9]{4}$
+```
+</p>
+</details>  
