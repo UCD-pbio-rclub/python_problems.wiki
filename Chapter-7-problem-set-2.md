@@ -19,15 +19,34 @@ Find me Beer using this https://api.openbrewerydb.org/breweries?
 
 Let's do some regex practice!
 
-1. a. Create a random DNA sequence of length 30.
-1. b. Using regex, please convert the DNA sequence to RNA. 
-
-2. I work for telemarketing company and I've been given a list of phone numbers to call today. Luckily for me, I only need to call properly formatted numbers with area codes of either 603 or 503. What regular expression can I use to pull these numbers from my list?
+1. Create a random DNA sequence of length 30. Using regex, please convert the DNA sequence to RNA. 
 
 <details><summary>Answer</summary>
 <p>
 
 ```python
+import re
+import random
+
+def seqstring(len):
+    return ''.join(random.choice("ATCG") for _ in range(len))
+
+DNA=seqstring(30)
+
+regex=re.compile("T")
+RNA=(regex.sub("U",noambi))
+print(RNA)
+```
+</p>
+</details>  
+
+2. I work for telemarketing company and I've been given a list of phone numbers to call today. Luckily for me, I only need to call properly formatted numbers with area codes of either 603 or 503. What regular expression can I use to pull these numbers from my list?
+Try [this](https://pythex.org) if you're having trouble.
+
+<details><summary>Answer</summary>
+<p>
+
+```
 ^\((?:603|503)\)[0-9]{3}-[0-9]{4}$
 ```
 </p>
