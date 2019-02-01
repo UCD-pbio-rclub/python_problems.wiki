@@ -88,3 +88,42 @@ reduced_RNASeq.describe()
 ```
 </p>
 </details> 
+
+
+## Joel
+
+1. Create a function to define if a string is a palindrome or not. 
+
+(A palindrome is a word or sentence that has the same letters backwards and forwards)
+
+a) Replacing whitespaces is a good way to start
+b) Watch out for upper/lower case differences 
+
+<details><summary>Answer</summary>
+<p>
+
+```python
+import re
+
+# use the .replace() method to remove the whitespaces 
+# use the .lower() method to make it case insensitive
+
+def isPalindrome(myString):
+    original = myString.replace(" ","").lower()
+    reversed = myString[::-1].replace(" ","").lower()
+    if (original == reversed):
+        print ("Palindrome")
+    else:
+        print ("Not a palindrome")
+```
+</p>
+</details>  
+
+Try with words/sentences like:
+
+* "Was it a car or a cat I saw"
+* "Ceci n'est pas un palindrome"
+* GCCTTCCG
+* CGTAATGC
+* Anita lava la tina
+* kayak
