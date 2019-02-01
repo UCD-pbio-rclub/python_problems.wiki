@@ -131,8 +131,11 @@ dropped = mir2.dropna()
 <details><summary>Answer</summary>
 <p>
 num = pd.Series(dropped['num'])
+
 total = pd.Series(dropped['total'])
+
 ratio = pd.Series(num/total)
+
 dropped['ratio']= ratio
 
 
