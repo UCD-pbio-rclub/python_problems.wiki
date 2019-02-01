@@ -7,3 +7,11 @@ Find me Beer using this https://api.openbrewerydb.org/breweries?
 2. Filter this data set down to only micro breweries in states that with begin and end with the same letter
 
 3. From the breweries found in part 2, find the farthest north, south, east, and west breweries. You may need to change the dtype of the columns
+
+
+## Rie
+1.Read csv data named "sRNAalignmentToTE.ForChap7Assignment.013119.csv" in my depository.Inspect the data.
+
+2. Some columns have number in percentage inside of the parentheses. Remove those parentheses, then place the values inside of parentheses to the separate columns.
+
+
