@@ -135,6 +135,7 @@ total = pd.Series(dropped['total'])
 ratio = pd.Series(num/total)
 dropped['ratio']= ratio
 
+
 </p>
 </details>
 
