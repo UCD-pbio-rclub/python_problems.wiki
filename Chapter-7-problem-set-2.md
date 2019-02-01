@@ -9,7 +9,7 @@ Find me Beer using this https://api.openbrewerydb.org/breweries?
 3. From the breweries found in part 2, find the farthest north, south, east, and west breweries. You may need to change the dtype of the columns
 
 
-## Rie
+## Rie  
 
 1.Read csv data named "sRNAalignmentToTE.ForChap7Assignment.013119.csv" in my depository.Inspect the data. 
  
