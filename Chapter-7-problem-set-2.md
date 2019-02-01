@@ -58,7 +58,8 @@ Try [this](https://pythex.org) if you're having trouble.
 
 <details><summary>Answer</summary>
 <p>
-```python
+
+```
 reduced_RNASeq = RNASeq.replace(NA, 0)
 reduced_RNASeq.describe()
 ```
@@ -66,18 +67,22 @@ reduced_RNASeq.describe()
 </details> 
 
 #### 2. we want to filtering outliers. Please find the genes that have any expression is higher than 15000 in any sample.
+
 <details><summary>Answer</summary>
 <p>
-```python
+
+```
 reduced_RNASeq[(np.abs(reduced_RNASeq) > 15000).any(1)]
 ```
 </p>
 </details> 
 
 #### 3. we would like to transform outliers. Please change the expression level exceeding 15000 in absolute value to 15000. Please check the new data distribution in each sample.
+
 <details><summary>Answer</summary>
 <p>
-```python
+
+```
 reduced_RNASeq[np.abs(reduced_RNASeq) > 15000] = np.sign(reduced_RNASeq) * 15000
 reduced_RNASeq.describe()
 ```
