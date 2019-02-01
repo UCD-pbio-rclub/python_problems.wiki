@@ -118,10 +118,25 @@ mir = pd.read_csv('soybean_miR.phythonClub.012519.csv')
 </details>
 
 2. Eliminated the rows containing 0 because I am not interested in those miRNAs!
+<details><summary>Answer</summary>
+<p>
+mir2 = mir.replace(0, NA)
+dropped = mir2.dropna()
+</p>
+</details>
+
 
 3. Compute miRNA ratio relative to the total. Append the ratio information in a new column. 
 
+<details><summary>Answer</summary>
+<p>
+num = pd.Series(dropped['num'])
+total = pd.Series(dropped['total'])
+ratio = pd.Series(num/total)
+dropped['ratio']= ratio
 
+</p>
+</details>
 
 ---
 
