@@ -9,3 +9,9 @@
 3. Inner join these three data frames. You will have to modify certain columns and be explicit about which columns to merge on. (should have 29 columns in the end)
 
 4. Set year,month,day,and origin to indexes
+
+## Min-Yao
+
+### This question is related to Hierarchical Indexing.
+
+#### 1. Using the same data from last week. (Import my RNA-Seq CPM data from 'Expression Browser_CPM_practice.xlsx' file. [Expression Browser_CPM_practice.xlsx](https://github.com/UCD-pbio-rclub/python-data-analysis_MinYaoJ/blob/master/Expression%20Browser_CPM_practice.xlsx)) In column names, the first number means plant genotype and the second part is one letter and a number which means the treatment condictions and sample numbers. please change them to multilevel columns names. For example, '6_c1' change it to genotype = '6', treatments = 'c', sample_number = '1'.
