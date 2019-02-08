@@ -56,3 +56,10 @@ density
 </p>
 </details>  
 
+## Kae 
+
+Using these baby name datasets from [1996](https://raw.githubusercontent.com/wesm/pydata-book/2nd-edition/datasets/babynames/yob1996.txt) and [1998](https://raw.githubusercontent.com/wesm/pydata-book/2nd-edition/datasets/babynames/yob1998.txt), make dataframes using the columns for name and the number of babies given that name. Merge the lists and see if there were any names used in one year but not the other. (I'm having trouble with this -- still working on it -- it can be done, right?)
+
+You might need to parse the lists down a bit for faster testing.
+
+
