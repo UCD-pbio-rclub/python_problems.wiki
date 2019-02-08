@@ -61,7 +61,7 @@ def seqstring(len):
 DNA=seqstring(30)
 
 regex=re.compile("T")
-RNA=(regex.sub("U",noambi))
+RNA=(regex.sub("U",DNA))
 print(RNA)
 ```
 </p>
