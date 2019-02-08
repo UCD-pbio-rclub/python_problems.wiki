@@ -19,3 +19,40 @@
 #### 2. In row labels, these numbers are Solyc ID for tomatoes. "Solyc" is the 5 letter abbreviation of Solanum lycopersicum, the 2 digit number following the 'Solyc' denotes the chromosome, 'g' denotes that the sequence is a gene, and the 6 digit number following the 'g' identifies the gene on the chromosome. The '.1' denotes the annotation version number of the locus. Please use hierarchical indexing to label another level of index to show which chromosome each gene on and give the index name 'chromosome'.
 
 #### 3. In order to compare genotypes and treatments, you want to know the summary statistics of different genotypes and treatments. Please calculate the average expression level of each gene in different genotypes and treatments.
+
+
+## Joel
+
+These datasets contain information on US population by state/region over a period of time, as well as the state's area.
+
+```python
+population = pd.read_csv("https://raw.githubusercontent.com/jakevdp/data-USstates/master/state-population.csv")
+areas = pd.read_csv("https://raw.githubusercontent.com/jakevdp/data-USstates/master/state-areas.csv")
+stateabrevs = pd.read_csv("https://raw.githubusercontent.com/jakevdp/data-USstates/master/state-abbrevs.csv")
+```
+
+Calculate the population density for the year 2012 (using the _total_ population)
+
+
+<details><summary>Answer</summary>
+<p>
+
+```python
+# Merge the state abbreviations with the areas dataset; this will help doing a second merge of the areas to the population table.
+
+mergedPop = pd.merge(population, pd.merge(areas,stateabrevs,on="state"),left_on='state/region', right_on='abbreviation',how="outer")
+
+# an outer merge on the second set helps mantain the data that doesn't have a match:
+population.shape[0] == mergedPop.shape[0] #the original population and the merged have the same number of rows.
+
+# Next, filter by total population (not just under 18) and year (2012)
+total2012 = mergedPop[(mergedPop["ages"] == "total") & (mergedPop["year"] == 2012)]
+
+# Calculate the population density:
+density = total2012["population"] / total2012["area (sq. mi)"]
+density
+
+```
+</p>
+</details>  
+
