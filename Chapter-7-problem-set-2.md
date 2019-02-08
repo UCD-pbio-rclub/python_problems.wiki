@@ -13,7 +13,19 @@ Find me Beer using this https://api.openbrewerydb.org/breweries?
 
 1. Read csv data named "sRNAalignmentToTE.ForChap7Assignment.013119.csv" in my depository.Inspect the data. (https://github.com/UCD-pbio-rclub/python-data-analysis_RieU/blob/master/sRNAalignmentToTE.ForChap7Assignment.013119.csv)
 
+<details><summary>Answer</summary>
+<p>
+
+data = pd.read_csv('sRNAalignmentToTE.ForChap7Assignment.013119.csv')
+
+</p>
+</details>  
+
 2. Some columns have number in percentage inside of the parentheses. Remove those parentheses, then place the values inside of parentheses to the separate columns.
+
+<details><summary>Answer</summary>
+<p>
+
 
 ## Kae
 
