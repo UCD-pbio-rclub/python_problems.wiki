@@ -54,7 +54,7 @@ Try [this](https://pythex.org) if you're having trouble.
 
 ## Min-Yao
 
-#### 1. Using the same data from last week. (Import my RNA-Seq CPM data from 'Expression Browser_CPM_practice.xlsx' file.) Remove the genes that have no expression in all samples and keep other no expression as "0". Check the data distribution in each sample.
+#### 1. Using the same data from last week. (Import my RNA-Seq CPM data from 'Expression Browser_CPM_practice.xlsx' file. [Expression Browser_CPM_practice.xlsx](https://github.com/UCD-pbio-rclub/python-data-analysis_MinYaoJ/blob/master/Expression%20Browser_CPM_practice.xlsx)) Remove the genes that have no expression in all samples and keep other no expression as "0". Check the data distribution in each sample.
 
 <details><summary>Answer</summary>
 <p>
