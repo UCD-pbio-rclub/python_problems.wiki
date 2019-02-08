@@ -16,7 +16,9 @@ Find me Beer using this https://api.openbrewerydb.org/breweries?
 <details><summary>Answer</summary>
 <p>
 
+```python
 data = pd.read_csv('sRNAalignmentToTE.ForChap7Assignment.013119.csv')
+```
 
 </p>
 </details>  
@@ -25,13 +27,16 @@ data = pd.read_csv('sRNAalignmentToTE.ForChap7Assignment.013119.csv')
 
 <details><summary>Answer</summary>
 <p>
-Removing parentheses, then assigning the values in parentheses to the new columns
+
+```python
+#Removing parentheses, then assigning the values in parentheses to the new columns
 data[['Aligned','AlginedRatio']] = data['Aligned'].str.split('\(|\)', expand = True).iloc[:,[0,1]]
 data[['notAligned','notAlginedRatio']] = data['notAligned'].str.split('\(|\)', expand = True).iloc[:,[0,1]]
 
-rearranging the order of the columns
+#rearranging the order of the columns
 col = ['totalReads', 'Aligned', 'AlginedRatio', 'notAligned','notAlginedRatio', 'libName']
 data = data.reindex(columns=col)
+```
 
 </p>
 </details>  
