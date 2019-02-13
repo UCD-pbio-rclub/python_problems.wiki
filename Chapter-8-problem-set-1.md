@@ -79,6 +79,7 @@ data2 = data.set_index(['miR','category'])
 </p>
 </details>  
 
+
 2. Select the data based on the category (known and novel). Hint: I reshape the data first. 
 
 <details><summary>Answer</summary>
