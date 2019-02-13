@@ -87,9 +87,7 @@ data2 = data.set_index(['miR','category'])
 ```python
 
 stackData = data2.stack()
-
 known = stackData.loc[:, 'known']
-
 novel = stackData.loc[:, 'novel']
 
 ```
