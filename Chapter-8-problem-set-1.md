@@ -63,3 +63,35 @@ Using these baby name datasets from [1996](https://raw.githubusercontent.com/wes
 You might need to parse the lists down a bit for faster testing.
 
 
+## Rie
+
+1. Read csv file, named "Rie_Chap8part1Data.021319.csv"(https://github.com/UCD-pbio-rclub/python-data-analysis_RieU/blob/master/Rie_Chap8part1Data.021319.csv). Set two indexes for the columns 'miR' and 'category'
+
+<details><summary>Answer</summary>
+<p>
+
+```python
+
+data = pd.read_csv('Rie_Chap8part1Data.021319.csv')
+data2 = data.set_index(['miR','category'])
+
+```
+</p>
+</details>  
+
+2. Select the data based on the category (known and novel). Hint: I reshape the data first. 
+
+<details><summary>Answer</summary>
+<p>
+
+```python
+
+stackData = data2.stack()
+
+known = stackData.loc[:, 'known']
+
+novel = stackData.loc[:, 'novel']
+
+```
+</p>
+</details>  
