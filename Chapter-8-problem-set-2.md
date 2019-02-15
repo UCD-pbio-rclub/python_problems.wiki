@@ -20,5 +20,5 @@ def RandomBingoNumber():
     call = {letter:[number]}
     return call
 ```
-Using this function and everything we have learned so far in this book, create a valid bingo card in the form of a data frame. You must use the function above. Output should look like this:  
+Using this function and everything we have learned so far in this book, create a valid bingo card in the form of a data frame. The numbers on your card must be generated using the function above. There are simpler ways to do this, but we going to do it the hard way. Output should look like this:  
 ![Bingo Card](https://github.com/UCD-pbio-rclub/python-data-analysis_JohnD/blob/master/examples/BingoCard.PNG?raw=true)
