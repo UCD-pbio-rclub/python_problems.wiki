@@ -8,15 +8,15 @@ import random
 def RandomBingoNumber():
     letter = random.choice('BINGO')
     if letter == 'B':
-        number = str(random.randint(1,16))
+        number = str(random.randint(1,15))
     if letter == 'I':
-        number = str(random.randint(16,31))
+        number = str(random.randint(16,30))
     if letter == 'N':
-        number = str(random.randint(31,46))
+        number = str(random.randint(31,45))
     if letter == 'G':
-        number = str(random.randint(46,61))
+        number = str(random.randint(46,60))
     if letter == 'O':
-        number = str(random.randint(61,76))
+        number = str(random.randint(61,75))
     call = {letter:[number]}
     return call
 ```
