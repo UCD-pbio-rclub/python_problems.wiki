@@ -60,7 +60,25 @@ density
 
 Using these baby name datasets from [1996](https://raw.githubusercontent.com/wesm/pydata-book/2nd-edition/datasets/babynames/yob1996.txt) and [1998](https://raw.githubusercontent.com/wesm/pydata-book/2nd-edition/datasets/babynames/yob1998.txt), make dataframes using the columns for name and the number of babies given that name. Merge the lists and see if there were any names used in one year but not the other. 
 
-You might need to parse the lists down a bit for faster testing.
+<details><summary>Answer</summary>
+<p>
+
+```python
+
+import pandas as pd
+bb6=pd.read_csv('/Users/klombardo/Garbage/babynames1996.txt', names=['name','sex','count'])
+bb8=pd.read_csv('/Users/klombardo/Garbage/babynames1998.txt',names=['name','sex','count'])
+
+new=pd.merge(bb6, bb8, on=['name','sex'],how='outer',indicator=True)
+new
+new[new['_merge'].str.contains("right_only")] 
+new[new['_merge'].str.contains("left_only")]
+#check to make sure everything adds up
+new[new['_merge'].str.contains("right_only|left_only")] 
+
+```
+</p>
+</details>  
 
 
 ## Rie
