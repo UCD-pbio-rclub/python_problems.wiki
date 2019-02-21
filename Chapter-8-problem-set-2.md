@@ -37,3 +37,27 @@ Using this function and everything we have learned so far in this book, create a
 #### Third, please merge these 2 DataFrames together (add the mean of gene expressions to the formatted DataFrame.) Therefore, we will add 8 new columns with hierarchical indexing. Please order the columns, so the mean column will be at the end of each treatment instead of at the end of the whole file.
 
 
+## Kae
+Using the merged babyname dataset we made last time ([1996](https://raw.githubusercontent.com/wesm/pydata-book/2nd-edition/datasets/babynames/yob1996.txt) and [1998](https://raw.githubusercontent.com/wesm/pydata-book/2nd-edition/datasets/babynames/yob1998.txt)), try stacking the data.
+
+<details><summary>Answer</summary>
+<p>
+
+``` python
+
+import pandas as pd
+bb6=pd.read_csv('/Users/klombardo/Garbage/babynames1996.txt', names=['name','sex','count'])
+bb8=pd.read_csv('/Users/klombardo/Garbage/babynames1998.txt',names=['name','sex','count'])
+
+new=pd.merge(bb6, bb8, on=['name','sex'],how='outer',indicator=True)
+new[new['_merge'].str.contains("right_only|left_only")]
+columns=pd.Index(['name','sex','count_x','count_y','_merge'])
+data=new.reindex(columns=columns)
+ldata=data.stack().reset_index().rename(columns={0:'namestats'})
+ldata
+```
+
+</p>
+</details>  
+
+Next, try pivoting the data.
