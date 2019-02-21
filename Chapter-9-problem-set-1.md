@@ -5,3 +5,7 @@
 1. Create a smiley face using 4 subplots
 
 2. Create a snowman on one plot
+
+## Min-Yao
+
+### Please use matplotlib to draw a 3D random walk.
