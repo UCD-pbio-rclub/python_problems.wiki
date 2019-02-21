@@ -8,4 +8,4 @@
 
 ## Min-Yao
 
-### Please use matplotlib to draw a 3D random walk for 1000 steps.
+### Please use matplotlib to draw a 3D random walk for 3000 steps.
