@@ -32,7 +32,8 @@ Using this function and everything we have learned so far in this book, create a
 
 #### First, please calculate the average expression level of each gene in different genotypes and treatments combination. 
 
-#### Second, please make a new DataFrame of these mean of gene experssions with hierarchical indexing. 
+#### Second, please make a new DataFrame of these mean of gene expressions with hierarchical indexing. 
 
-#### Third, please merge these 2 dataframes together (add the mean of gene experssions to the formated DataFrame.) Therefore, we will add 8 new columns with hierarchical indexing.
+#### Third, please merge these 2 DataFrames together (add the mean of gene expressions to the formatted DataFrame.) Therefore, we will add 8 new columns with hierarchical indexing. Please order the columns, so the mean column will be at the end of each treatment instead of at the end of the whole file.
+
 
