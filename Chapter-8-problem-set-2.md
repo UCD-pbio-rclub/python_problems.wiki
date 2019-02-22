@@ -61,3 +61,24 @@ ldata
 </details>  
 
 Next, try pivoting the data.
+
+##Rie
+Merge the two data files by two columns ('lib' and 'totalReads')
+
+<details><summary>Answer</summary>
+<p>
+
+``` python
+
+import pandas as pd
+import numpy as np
+
+sRNAdata = pd.read_csv('Rie.21ntCounts.022119.csv')
+miRdata = pd.read_csv('Rie.miRCounts.022119.csv')
+
+mergeddata = pd.merge(sRNAdata, miRdata, on=['lib','totalReads'], how='left')
+
+```
+
+</p>
+</details> 
