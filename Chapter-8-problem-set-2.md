@@ -65,7 +65,9 @@ Next, try pivoting the data.
 ## Rie
 
 Merge the two data files by two columns ('lib' and 'totalReads')
+
 https://github.com/UCD-pbio-rclub/python-data-analysis_RieU/blob/master/Rie.21ntCounts.022119.csv
+
 https://github.com/UCD-pbio-rclub/python-data-analysis_RieU/blob/master/Rie.miRCounts.022119.csv
 
 <details><summary>Answer</summary>
