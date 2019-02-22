@@ -32,10 +32,90 @@ Using this function and everything we have learned so far in this book, create a
 
 #### First, please calculate the average expression level of each gene in different genotypes and treatments combination. 
 
+<details><summary>Answer</summary>
+<p>
+
+``` python
+
+xlsx = pd.ExcelFile('HW7/Expression Browser_CPM_practice.xlsx')
+RNASeq = pd.read_excel(xlsx, 'Expression Browser_CPM')
+RNASeq.head()
+RNASeq = RNASeq.set_index('Name')
+RNASeq.head()
+RNASeq_col_list = RNASeq.columns.tolist()
+RNASeq_col_list
+RNASeq_column = pd.DataFrame(RNASeq_col_list)
+RNASeq_column
+RNASeq_column2 = RNASeq_column[0].apply(lambda x: pd.Series(list(x.replace('_',''))))
+RNASeq_column2
+RNASeq_column3 = RNASeq_column2.drop(columns=[3])
+RNASeq_column3
+multiindex_column = pd.MultiIndex.from_frame(RNASeq_column3)
+multiindex_column
+RNASeq.columns = multiindex_column
+RNASeq.head()
+RNASeq.columns.names = ['genotype', 'treatments', 'sample_number']
+RNASeq.head()
+index_list = pd.DataFrame(RNASeq.index.tolist())
+index_list
+chromosome = index_list[0].apply(lambda x: x[5:7])
+chromosome
+solycID = pd.Series(RNASeq.index)
+solycID
+newRNASeq = RNASeq.set_index([solycID, chromosome])
+newRNASeq
+newRNASeq.index.names = ['SolycID','chromosome']
+newRNASeq
+newRNASeq.mean(level=['genotype','treatments'], axis=1)
+
+```
+
+</p>
+</details> 
+
 #### Second, please make a new DataFrame of these mean of gene expressions with hierarchical indexing. 
+
+<details><summary>Answer</summary>
+<p>
+
+``` python
+
+newRNASeq_mean = newRNASeq.mean(level=['genotype','treatments'], axis=1)
+newRNASeq_mean
+newRNASeq_mean_column = pd.DataFrame(newRNASeq_mean.columns.tolist())
+newRNASeq_mean_column
+newRNASeq_mean_column[2] = 'm'
+newRNASeq_mean_column
+multiindex_mean_column = pd.MultiIndex.from_frame(newRNASeq_mean_column)
+multiindex_mean_column
+newRNASeq_mean.columns = multiindex_mean_column
+newRNASeq_mean
+newRNASeq_mean.columns.names = ['genotype', 'treatments', 'sample_number']
+newRNASeq_mean.head()
+
+```
+
+</p>
+</details> 
 
 #### Third, please merge these 2 DataFrames together (add the mean of gene expressions to the formatted DataFrame.) Therefore, we will add 8 new columns with hierarchical indexing. Please order the columns, so the mean column will be at the end of each treatment instead of at the end of the whole file.
 
+<details><summary>Answer</summary>
+<p>
+
+``` python
+
+final_RNASeq = pd.merge(newRNASeq,newRNASeq_mean,left_index=True, right_index=True)
+final_RNASeq
+final_RNASeq0 = final_RNASeq.reindex(columns=list('6523'), level=0)
+final_RNASeq0.head()
+final_RNASeq1 = final_RNASeq0.reindex(columns=list('ct'), level=1)
+final_RNASeq1.head()
+
+```
+
+</p>
+</details> 
 
 ## Kae
 Using the merged babyname dataset we made last time ([1996](https://raw.githubusercontent.com/wesm/pydata-book/2nd-edition/datasets/babynames/yob1996.txt) and [1998](https://raw.githubusercontent.com/wesm/pydata-book/2nd-edition/datasets/babynames/yob1998.txt)), try stacking the data.
