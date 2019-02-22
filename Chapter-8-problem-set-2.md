@@ -62,7 +62,8 @@ ldata
 
 Next, try pivoting the data.
 
-##Rie
+## Rie
+
 Merge the two data files by two columns ('lib' and 'totalReads')
 
 <details><summary>Answer</summary>
