@@ -74,5 +74,13 @@ Water boils at 100˚C and freezes at ~32˚F. Looking at the plots, it seems that
 </p>
 </details>
 
+## Julin
+
+Use the [tomato data set](https://github.com/UCD-pbio-rclub/python_problems/blob/master/Tomato.csv)
+
+1.  Make a boxplot of hypocotyl length ("hyp") with the data plotted separately for 'species' and 'trt'.  Try making this plot both with and without using facets.
+
+2. Make a plot of the internode data, int1, int2, int3, and int4 where each internode is in a different facet.  plot values for each trt and species.  Layout the plot so that it is a 2X2 grid 
+
 
 
