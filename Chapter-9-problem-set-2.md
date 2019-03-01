@@ -25,3 +25,54 @@ Note: In the 2nd plot, there are approximately the same number of points in each
 
 ### 2. Please use the Solyc ID to find these genes in this dataset and make boxplots to show the expression level of each gene in different genotypes and treatments combination.
 
+
+## Joel Rodriguez
+
+Use the weather data from the _nycflights13_ dataset (https://raw.githubusercontent.com/hadley/nycflights13/master/data-raw/weather.csv) to have some fun plotting.
+
+
+1. How would you look at the overall distribution of temperatures in each airport (origin). 
+For now, don't filter by month/day/hour.  
+
+<details><summary>1 (answer)</summary>
+<p>
+
+Use a boxplot:
+
+```python
+import pandas as pd
+weather = pd.read_csv('https://raw.githubusercontent.com/hadley/nycflights13/master/data-raw/weather.csv')
+weather.boxplot(column=["temp"],by=["origin"])
+```
+
+</p>
+</details>
+
+2. Plot the temperatures over a warm and a cold month. Is the scale in farenheit or celsius? 
+
+<details><summary>2 (answer)</summary>
+<p>
+
+
+```python
+import seaborn as sns
+
+## Plot December, using hour as the x axis. 
+# seaborn automatically uses the mean as the main line and shades the ranges.
+dat = weather[(weather.month==12)]
+sns.lineplot(data=dat, x="hour",y="temp",hue="origin",style="origin",palette="tab10", linewidth=2.5)
+
+## Plot July, now using day as the x axis. 
+dat = weather[(weather.month==7)]
+sns.lineplot(data=dat, x="day",y="temp",hue="origin",style="origin", linewidth=2.5)
+
+
+Water boils at 100˚C and freezes at ~32˚F. Looking at the plots, it seems that temperatures are given in ˚F. 
+
+```
+
+</p>
+</details>
+
+
+
