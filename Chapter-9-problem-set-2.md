@@ -84,5 +84,5 @@ Use the [tomato data set](https://github.com/UCD-pbio-rclub/python_problems/blob
 
 ## Kae 
 
-Using the data [here](https://raw.githubusercontent.com/UCD-pbio-rclub/python-data-analysis_KaeL/master/titanic.csv) please make a bar graph showing the number of men and the number of women that survived the trip on the titanic at each age point.
+Using the data [here](https://raw.githubusercontent.com/UCD-pbio-rclub/python-data-analysis_KaeL/master/titanic.csv) please make a bar graph showing the number of men and the number of women (a bar for each) that survived the trip on the titanic at each age point.
 
