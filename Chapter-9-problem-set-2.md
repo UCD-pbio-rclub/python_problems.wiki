@@ -21,7 +21,7 @@ Note: In the 2nd plot, there are approximately the same number of points in each
 #### 4CL (4-COUMARATE:CoA LIGASE)
 #### F5H (FERULATE 5-HYDROXYLASE)
 
-1. Please go to [Sol Genomics](https://solgenomics.net/) and find out the Solyc ID for these genes.
+### 1. Please go to [Sol Genomics](https://solgenomics.net/) and find out the Solyc ID for these genes.
 
-2. Please use the Solyc ID to find these genes in this dataset and make boxplots to show the expression level of each gene in different genotypes and treatments combination.
+### 2. Please use the Solyc ID to find these genes in this dataset and make boxplots to show the expression level of each gene in different genotypes and treatments combination.
 
