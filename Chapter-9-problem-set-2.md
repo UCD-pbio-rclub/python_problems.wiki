@@ -82,5 +82,7 @@ Use the [tomato data set](https://github.com/UCD-pbio-rclub/python_problems/blob
 
 2. Make a plot of the internode data, int1, int2, int3, and int4 where each internode is in a different facet.  plot values for each trt and species.  Layout the plot so that it is a 2X2 grid 
 
+## Kae 
 
+Using the data [here](https://raw.githubusercontent.com/UCD-pbio-rclub/python-data-analysis_KaeL/master/titanic.csv) please make a bar graph showing the number of men and the number of women that survived the trip on the titanic at each age point.
 
