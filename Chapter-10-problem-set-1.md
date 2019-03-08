@@ -16,3 +16,60 @@ Using the same data from chapter 8. (Import my RNA-Seq CPM data from 'Expression
 
 Using the data [from before](https://raw.githubusercontent.com/UCD-pbio-rclub/python-data-analysis_KaeL/master/titanic.csv), group the passengers by embark code and total the survivors in each group.
 
+
+## Joel
+
+
+Using the weather data from last week (https://raw.githubusercontent.com/hadley/nycflights13/master/data-raw/weather.csv):
+
+
+1. Use grouping functions to visualize the average temperature and humidity by airport over the year 
+ 
+
+<details><summary>1 (answer)</summary>
+<p>
+
+
+```python
+import pandas as pd
+import seaborn as sns
+
+# Read the data
+weather = pd.read_csv('https://raw.githubusercontent.com/hadley/nycflights13/master/data-raw/weather.csv')
+
+# Subset. The .reset_index() method converts the keys into columns, this will make 
+origin_month_mean = weather.groupby(['origin', 'month'])[['temp','humid']].mean().reset_index()
+
+# Plot with seaborn
+sns.lineplot(data=origin_month_mean, x="month",y="temp",hue="origin",style="origin",palette="tab10", linewidth=2.5)
+
+sns.lineplot(data=origin_month_mean, x="month",y="humid",hue="origin",style="origin",palette="tab10", linewidth=2.5)
+```
+
+</p>
+</details>
+
+
+2. How can you visualize the average daily ranges of humidity over the year (monthly)?
+ 
+
+<details><summary>2 (answer)</summary>
+<p>
+
+
+```python
+# Include day in the grouping factors
+origin_month_day_mean = weather.groupby(['origin', 'month','day'])[['temp','humid']].mean().reset_index()
+
+
+# Seaborn will add the ranges of the days within a month as a shade to the mean line.  
+sns.lineplot(data=origin_month_day_mean, x="month",y="humid",hue="origin",style="origin",palette="tab10", linewidth=2.5)
+
+# Another way to visualize it is with a boxplot or a swarm
+sns.catplot(data=origin_month_day_mean, x="month",y="humid",hue="origin",palette="tab10",kind="swarm",col="origin")
+
+sns.catplot(data=origin_month_day_mean, x="month",y="humid",hue="origin",palette="tab10",kind="boxen",col="origin")
+```
+</p>
+</details>
+
