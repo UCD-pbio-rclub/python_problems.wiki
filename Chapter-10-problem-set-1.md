@@ -14,5 +14,5 @@ Using the same data from chapter 8. (Import my RNA-Seq CPM data from 'Expression
 
 ## Kae 
 
-Using the data [from before](https://raw.githubusercontent.com/UCD-pbio-rclub/python-data-analysis_KaeL/master/titanic.csv) group the passengers by embark code and total the survivors in each group.
+Using the data [from before](https://raw.githubusercontent.com/UCD-pbio-rclub/python-data-analysis_KaeL/master/titanic.csv), group the passengers by embark code and total the survivors in each group.
 
