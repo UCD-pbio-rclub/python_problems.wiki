@@ -10,3 +10,4 @@ Welcome to the python_problems wiki!
 * [Chapter 8 problem set 2](https://github.com/UCD-pbio-rclub/python_problems/wiki/Chapter-8-problem-set-2)
 * [Chapter 9 problem set 1](https://github.com/UCD-pbio-rclub/python_problems/wiki/Chapter-9-problem-set-1)
 * [Chapter 9 problem set 2](https://github.com/UCD-pbio-rclub/python_problems/wiki/Chapter-9-problem-set-2)
+* [Chapter 10 problem set 1](https://github.com/UCD-pbio-rclub/python_problems/wiki/Chapter-10-problem-set-1)
