@@ -73,3 +73,12 @@ sns.catplot(data=origin_month_day_mean, x="month",y="humid",hue="origin",palette
 </p>
 </details>
 
+## Rie 
+The topic is a bit off, but the data is for [candy ranking](https://github.com/UCD-pbio-rclub/python-data-analysis_RieU/blob/master/Assignment/candy-data.csv) for Halloween from FiveThirtyEight. If you are interested, the article is [here](https://fivethirtyeight.com/features/the-ultimate-halloween-candy-power-ranking/). 
+
+1. Find how many candies contain chocolate and/or caramel (or neither). 0 means "no" whereas 1 means "yes". 
+
+2. Find the averages for sugar content, price and win percent for each category above. 
+
+
+
